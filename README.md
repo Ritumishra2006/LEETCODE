@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ritumishra2006/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Ritumishra2006/LEETCODE/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/Ritumishra2006/LEETCODE/tree/master/1882-process-tasks-using-servers) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Ritumishra2006/LEETCODE/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Ritumishra2006/LEETCODE/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ritumishra2006/LEETCODE/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/Ritumishra2006/LEETCODE/tree/master/2747-count-zero-request-servers) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/Ritumishra2006/LEETCODE/tree/master/0645-set-mismatch) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Ritumishra2006/LEETCODE/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Ritumishra2006/LEETCODE/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Ritumishra2006/LEETCODE/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2747-count-zero-request-servers](https://github.com/Ritumishra2006/LEETCODE/tree/master/2747-count-zero-request-servers) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Ritumishra2006/LEETCODE/tree/master/3483-unique-3-digit-even-numbers) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/Ritumishra2006/LEETCODE/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -93,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0835-image-overlap](https://github.com/Ritumishra2006/LEETCODE/tree/master/0835-image-overlap) |
 | [1267-count-servers-that-communicate](https://github.com/Ritumishra2006/LEETCODE/tree/master/1267-count-servers-that-communicate) |
+| [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Ritumishra2006/LEETCODE/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Ritumishra2006/LEETCODE/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Ritumishra2006/LEETCODE/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Two Pointers
