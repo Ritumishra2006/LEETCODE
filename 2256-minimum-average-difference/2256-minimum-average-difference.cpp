@@ -2,42 +2,34 @@ class Solution {
 public:
     int minimumAverageDifference(vector<int>& nums) {
         int n = nums.size();
-        vector<long> diff1;
-        vector<long> diff2;
 
-        long long sum1 = 0; 
-        long long sum2 = 0;
+        long long total = 0;
+        for(int i = 0; i < n; i++) {
+            total += nums[i];
+        }
+
+        long long prefix = 0;
+        long long mini = LLONG_MAX;
+        int ans = 0;
 
         for(int i = 0; i < n; i++) {
-           sum1 += nums[i];
-           diff1.push_back(sum1/(i+1));
-        }
-        for(int i = 0; i < n; i++) {
-           sum2 += nums[i];
-        }
-     
-       long long suff = sum2;
+            prefix += nums[i];
 
-       for(int i = 0; i < n; i++) {
-        suff -= nums[i];
+            long long left = prefix/(i+1);
 
-        if(i == n-1) {
-            diff2.push_back(0);
-        } else {
-            diff2.push_back(suff / (n-i-1));
+            long long right = 0;
+
+            if(i != n-1) {
+                right = (total - prefix) /(n-i-1);
+            }
+
+            long long diff = abs(right - left);
+
+            if(diff < mini) {
+                mini = diff;
+                ans = i;
+            }
         }
-       }
-       long long mini = LLONG_MAX;
-       int ans = 0;
-
-       for(int i = 0; i < n; i++) {
-        long long diff = abs(diff1[i] - diff2[i]);
-
-        if(diff < mini) {
-            mini = diff;
-            ans = i;
-        }
-       }
-       return ans;
+        return ans;
     }
 };
