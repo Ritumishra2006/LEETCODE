@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Ritumishra2006/LEETCODE/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/Ritumishra2006/LEETCODE/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Ritumishra2006/LEETCODE/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0035-search-insert-position](https://github.com/Ritumishra2006/LEETCODE/tree/master/0035-search-insert-position) |
 | [0075-sort-colors](https://github.com/Ritumishra2006/LEETCODE/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/Ritumishra2006/LEETCODE/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/Ritumishra2006/LEETCODE/tree/master/0088-merge-sorted-array) |
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Ritumishra2006/LEETCODE/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Ritumishra2006/LEETCODE/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Ritumishra2006/LEETCODE/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0287-find-the-duplicate-number](https://github.com/Ritumishra2006/LEETCODE/tree/master/0287-find-the-duplicate-number) |
