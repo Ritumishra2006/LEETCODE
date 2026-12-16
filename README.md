@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Ritumishra2006/LEETCODE/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ritumishra2006/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Ritumishra2006/LEETCODE/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Ritumishra2006/LEETCODE/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1882-process-tasks-using-servers](https://github.com/Ritumishra2006/LEETCODE/tree/master/1882-process-tasks-using-servers) |
 | [2133-check-if-every-row-and-column-contains-all-numbers](https://github.com/Ritumishra2006/LEETCODE/tree/master/2133-check-if-every-row-and-column-contains-all-numbers) |
 | [2256-minimum-average-difference](https://github.com/Ritumishra2006/LEETCODE/tree/master/2256-minimum-average-difference) |
@@ -179,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1389-create-target-array-in-the-given-order](https://github.com/Ritumishra2006/LEETCODE/tree/master/1389-create-target-array-in-the-given-order) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Ritumishra2006/LEETCODE/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Ritumishra2006/LEETCODE/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Ritumishra2006/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2500-delete-greatest-value-in-each-row](https://github.com/Ritumishra2006/LEETCODE/tree/master/2500-delete-greatest-value-in-each-row) |
 | [3360-stone-removal-game](https://github.com/Ritumishra2006/LEETCODE/tree/master/3360-stone-removal-game) |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1401-circle-and-rectangle-overlapping](https://github.com/Ritumishra2006/LEETCODE/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Ritumishra2006/LEETCODE/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Ritumishra2006/LEETCODE/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Ritumishra2006/LEETCODE/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2469-convert-the-temperature](https://github.com/Ritumishra2006/LEETCODE/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/Ritumishra2006/LEETCODE/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2652-sum-multiples](https://github.com/Ritumishra2006/LEETCODE/tree/master/2652-sum-multiples) |
@@ -295,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/Ritumishra2006/LEETCODE/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Ritumishra2006/LEETCODE/tree/master/0206-reverse-linked-list) |
 | [0779-k-th-symbol-in-grammar](https://github.com/Ritumishra2006/LEETCODE/tree/master/0779-k-th-symbol-in-grammar) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Ritumishra2006/LEETCODE/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Ritumishra2006/LEETCODE/tree/master/3483-unique-3-digit-even-numbers) |
 ## Enumeration
 |  |
@@ -304,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Ritumishra2006/LEETCODE/tree/master/0387-first-unique-character-in-a-string) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Ritumishra2006/LEETCODE/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Counting
 |  |
 | ------- |
