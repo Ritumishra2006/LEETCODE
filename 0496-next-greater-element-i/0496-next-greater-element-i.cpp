@@ -1,24 +1,30 @@
 class Solution {
 public:
     vector<int> nextGreaterElement(vector<int>& nums1, vector<int>& nums2) {
-        int n = nums1.size();
-        int m = nums2.size();
-        vector<int> ans(nums1.size(), -1);
+        vector<int> v;
+        stack<int> s;
+        for (int i = 0; i < nums1.size(); i++) {
 
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < m; j++) {
-                if (nums1[i] == nums2[j]) {
-                    for (int k = j + 1; k < m; k++) {
-                        if (nums2[k] > nums2[j]) {
-                            ans[i] = nums2[k];
-                            break;
-                        }
-                    }
-                
-                break;
+            while (s.size() > 0) {
+                s.pop();
+            }
+            for (int j = nums2.size() - 1; j >= 0; j--) {
+
+                if (nums2[j] == nums1[i]) {
+                    break;
                 }
+                s.push(nums2[j]);
+            }
+            while (s.size() > 0 && s.top() <= nums1[i]) {
+                s.pop();
+            }
+            if (s.size() == 0) {
+                v.push_back(-1);
+            } else {
+                v.push_back(s.top());
             }
         }
-        return ans;
+        // reverse(v.begin(), v.end());
+        return v;
     }
 };
