@@ -15,7 +15,7 @@ public:
             v.push_back(maxh.top().second);
             maxh.pop();
         }
-        sort(v.begin(), v.end());
+         sort(v.begin(), v.end());
         return v;
     }
 };
