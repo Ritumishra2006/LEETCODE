@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3996-even-number-of-knight-moves](https://github.com/Ritumishra2006/LEETCODE/tree/master/3996-even-number-of-knight-moves) |
 | [4001-aggregate-two-time-series](https://github.com/Ritumishra2006/LEETCODE/tree/master/4001-aggregate-two-time-series) |
 | [4014-minimum-total-price-after-applying-discounts](https://github.com/Ritumishra2006/LEETCODE/tree/master/4014-minimum-total-price-after-applying-discounts) |
+| [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Ritumishra2006/LEETCODE/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Ritumishra2006/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/Ritumishra2006/LEETCODE/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3842-toggle-light-bulbs](https://github.com/Ritumishra2006/LEETCODE/tree/master/3842-toggle-light-bulbs) |
+| [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Ritumishra2006/LEETCODE/tree/master/4048-count-values-with-equally-spaced-occurrences-i) |
 ## Bit Manipulation
 |  |
 | ------- |
